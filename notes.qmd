@@ -1,0 +1,9 @@
+---
+title: "Notes"
+listing:
+  contents: notes
+  sort: "date desc"
+  type: default
+---
+
+Occasional notes on materials, crystal growth, experiments, and research.

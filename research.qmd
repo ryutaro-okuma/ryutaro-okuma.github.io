@@ -1,0 +1,15 @@
+---
+title: "Research"
+---
+
+# New Materials Discovery
+
+I search for new quantum materials through exploratory synthesis, with an emphasis on compounds and structures that open new routes to quantum phenomena.
+
+# Single Crystal Growth
+
+A newly discovered compound becomes much more powerful as a research platform when it can be grown as a high-quality single crystal. Crystal growth is therefore a central part of my work.
+
+# From Materials to Physics
+
+After obtaining single crystals, I investigate their magnetic and electronic properties using techniques including neutron scattering, ARPES, μSR, STM, high magnetic fields, transport, and thermodynamic measurements.

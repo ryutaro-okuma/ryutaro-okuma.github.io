@@ -1,0 +1,121 @@
+[
+  {
+    "objectID": "cv.html",
+    "href": "cv.html",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Assistant Professor\nInstitute for Solid State Physics, The University of Tokyo"
+  },
+  {
+    "objectID": "cv.html#current-position",
+    "href": "cv.html#current-position",
+    "title": "Curriculum Vitae",
+    "section": "",
+    "text": "Assistant Professor\nInstitute for Solid State Physics, The University of Tokyo"
+  },
+  {
+    "objectID": "cv.html#employment",
+    "href": "cv.html#employment",
+    "title": "Curriculum Vitae",
+    "section": "Employment",
+    "text": "Employment\nAdd positions here."
+  },
+  {
+    "objectID": "cv.html#education",
+    "href": "cv.html#education",
+    "title": "Curriculum Vitae",
+    "section": "Education",
+    "text": "Education\nAdd education here."
+  },
+  {
+    "objectID": "cv.html#awards-and-grants",
+    "href": "cv.html#awards-and-grants",
+    "title": "Curriculum Vitae",
+    "section": "Awards and Grants",
+    "text": "Awards and Grants\nAdd awards and grants here."
+  },
+  {
+    "objectID": "cv.html#invited-talks",
+    "href": "cv.html#invited-talks",
+    "title": "Curriculum Vitae",
+    "section": "Invited Talks",
+    "text": "Invited Talks\nAdd invited talks here."
+  },
+  {
+    "objectID": "news-latest.html",
+    "href": "news-latest.html",
+    "title": "Ryutaro Okuma",
+    "section": "",
+    "text": "2026-08-24 — Publication: Example: Our new paper was published."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ryutaro Okuma",
+    "section": "",
+    "text": "I am an experimental condensed-matter physicist and solid-state chemist interested in discovering new quantum materials.\nMy research starts with finding and synthesizing new compounds. I grow high-quality single crystals and explore their magnetic and electronic properties using neutron scattering, spectroscopy, transport, and high-field measurements.\nNew materials · Crystal growth · Quantum magnetism · Electronic states\n\n\n\n\nI explore unexplored chemical compositions and crystal structures to discover materials hosting unusual electronic and magnetic states.\n\n\n\nA central part of my research is turning newly discovered compounds into high-quality single crystals suitable for advanced experiments.\n\n\n\nI investigate the quantum phenomena emerging from these materials using neutron scattering, ARPES, μSR, STM, high magnetic fields, and transport measurements.\n\n\n\n\nGdGaI — van der Waals antiferromagnetic semiconductor with unconventional magnetic order.\nNd₄Os₃ZnO₁₄ — conducting 5d transition-metal oxide with a two-dimensional kagome lattice.\nNa₂PrO₃ — rare-earth quantum magnet.\nCeSiI and related iodides — layered magnetic materials discovered through exploratory crystal growth.\n\n\n\n\n\n2026-08-24 — Publication: Example: Our new paper was published.\n\nAll news →"
+  },
+  {
+    "objectID": "index.html#research",
+    "href": "index.html#research",
+    "title": "Ryutaro Okuma",
+    "section": "",
+    "text": "I explore unexplored chemical compositions and crystal structures to discover materials hosting unusual electronic and magnetic states.\n\n\n\nA central part of my research is turning newly discovered compounds into high-quality single crystals suitable for advanced experiments.\n\n\n\nI investigate the quantum phenomena emerging from these materials using neutron scattering, ARPES, μSR, STM, high magnetic fields, and transport measurements."
+  },
+  {
+    "objectID": "index.html#selected-materials",
+    "href": "index.html#selected-materials",
+    "title": "Ryutaro Okuma",
+    "section": "",
+    "text": "GdGaI — van der Waals antiferromagnetic semiconductor with unconventional magnetic order.\nNd₄Os₃ZnO₁₄ — conducting 5d transition-metal oxide with a two-dimensional kagome lattice.\nNa₂PrO₃ — rare-earth quantum magnet.\nCeSiI and related iodides — layered magnetic materials discovered through exploratory crystal growth."
+  },
+  {
+    "objectID": "index.html#latest-news",
+    "href": "index.html#latest-news",
+    "title": "Ryutaro Okuma",
+    "section": "",
+    "text": "2026-08-24 — Publication: Example: Our new paper was published.\n\nAll news →"
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Occasional notes on materials, crystal growth, experiments, and research.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "New Materials Discovery\nI search for new quantum materials through exploratory synthesis, with an emphasis on compounds and structures that open new routes to quantum phenomena.\n\n\nSingle Crystal Growth\nA newly discovered compound becomes much more powerful as a research platform when it can be grown as a high-quality single crystal. Crystal growth is therefore a central part of my work.\n\n\nFrom Materials to Physics\nAfter obtaining single crystals, I investigate their magnetic and electronic properties using techniques including neutron scattering, ARPES, μSR, STM, high magnetic fields, transport, and thermodynamic measurements."
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
+    "section": "",
+    "text": "Short research updates. Add new items at the top."
+  },
+  {
+    "objectID": "news.html#publication",
+    "href": "news.html#publication",
+    "title": "News",
+    "section": "2026-08-24 — Publication",
+    "text": "2026-08-24 — Publication\nExample news item. Replace this with your latest research update."
+  },
+  {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Add publications here, newest first. A BibTeX-based automatic list can be added later if desired."
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\n\nPaper title\nR. Okuma et al.\nJournal volume, pages (2026).\nDOI"
+  }
+]
