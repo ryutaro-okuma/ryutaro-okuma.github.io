@@ -1,5 +1,40 @@
 [
   {
+    "objectID": "publications.html",
+    "href": "publications.html",
+    "title": "Publications",
+    "section": "",
+    "text": "Add publications here, newest first. A BibTeX-based automatic list can be added later if desired."
+  },
+  {
+    "objectID": "publications.html#section",
+    "href": "publications.html#section",
+    "title": "Publications",
+    "section": "2026",
+    "text": "2026\n\nPaper title\nR. Okuma et al.\nJournal volume, pages (2026).\nDOI"
+  },
+  {
+    "objectID": "news.html",
+    "href": "news.html",
+    "title": "News",
+    "section": "",
+    "text": "Short research updates. Add new items at the top."
+  },
+  {
+    "objectID": "news.html#publication",
+    "href": "news.html#publication",
+    "title": "News",
+    "section": "2026-08-24 — Publication",
+    "text": "2026-08-24 — Publication\nExample news item. Replace this with your latest research update."
+  },
+  {
+    "objectID": "notes.html",
+    "href": "notes.html",
+    "title": "Notes",
+    "section": "",
+    "text": "Occasional notes on materials, crystal growth, experiments, and research.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -42,13 +77,6 @@
     "text": "Invited Talks\nAdd invited talks here."
   },
   {
-    "objectID": "news-latest.html",
-    "href": "news-latest.html",
-    "title": "Ryutaro Okuma",
-    "section": "",
-    "text": "2026-08-24 — Publication: Example: Our new paper was published."
-  },
-  {
     "objectID": "index.html",
     "href": "index.html",
     "title": "Ryutaro Okuma",
@@ -77,13 +105,6 @@
     "text": "2026-08-24 — Publication: Example: Our new paper was published.\n\nAll news →"
   },
   {
-    "objectID": "notes.html",
-    "href": "notes.html",
-    "title": "Notes",
-    "section": "",
-    "text": "Occasional notes on materials, crystal growth, experiments, and research.\n\n\n\n\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "research.html",
     "href": "research.html",
     "title": "Research",
@@ -91,31 +112,10 @@
     "text": "New Materials Discovery\nI search for new quantum materials through exploratory synthesis, with an emphasis on compounds and structures that open new routes to quantum phenomena.\n\n\nSingle Crystal Growth\nA newly discovered compound becomes much more powerful as a research platform when it can be grown as a high-quality single crystal. Crystal growth is therefore a central part of my work.\n\n\nFrom Materials to Physics\nAfter obtaining single crystals, I investigate their magnetic and electronic properties using techniques including neutron scattering, ARPES, μSR, STM, high magnetic fields, transport, and thermodynamic measurements."
   },
   {
-    "objectID": "news.html",
-    "href": "news.html",
-    "title": "News",
+    "objectID": "news-latest.html",
+    "href": "news-latest.html",
+    "title": "Ryutaro Okuma",
     "section": "",
-    "text": "Short research updates. Add new items at the top."
-  },
-  {
-    "objectID": "news.html#publication",
-    "href": "news.html#publication",
-    "title": "News",
-    "section": "2026-08-24 — Publication",
-    "text": "2026-08-24 — Publication\nExample news item. Replace this with your latest research update."
-  },
-  {
-    "objectID": "publications.html",
-    "href": "publications.html",
-    "title": "Publications",
-    "section": "",
-    "text": "Add publications here, newest first. A BibTeX-based automatic list can be added later if desired."
-  },
-  {
-    "objectID": "publications.html#section",
-    "href": "publications.html#section",
-    "title": "Publications",
-    "section": "2026",
-    "text": "2026\n\nPaper title\nR. Okuma et al.\nJournal volume, pages (2026).\nDOI"
+    "text": "2026-08-24 — Publication: Example: Our new paper was published."
   }
 ]
