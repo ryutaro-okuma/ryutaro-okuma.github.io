@@ -1,0 +1,2 @@
+<!-- Keep this short. Optional manual fallback; the News page is the main log. -->
+- **2026-08-24 — Publication:** Example: Our new paper was published.

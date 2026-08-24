@@ -1,0 +1,17 @@
+---
+title: "News"
+---
+
+Short research updates. Add new items at the top.
+
+<!-- COPY THIS TEMPLATE FOR A NEW ITEM:
+
+## YYYY-MM-DD — Category
+
+Your one- or two-sentence update. [Optional link](https://example.com)
+
+-->
+
+## 2026-08-24 — Publication
+
+Example news item. Replace this with your latest research update.
